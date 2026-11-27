@@ -1,0 +1,71 @@
+{
+    "name": "m4v3rick4git/flarum-lineup",
+    "description": "Bundesliga football lineups for Flarum 2 with provider-ready architecture and server-side PNG output.",
+    "keywords": [
+        "flarum"
+    ],
+    "type": "flarum-extension",
+    "license": "MIT",
+    "require": {
+        "php": "^8.3",
+        "ext-gd": "*",
+        "ext-dom": "*",
+        "ext-curl": "*",
+        "flarum/core": "^2.0",
+        "guzzlehttp/guzzle": "^7.0"
+    },
+    "authors": [
+        {
+            "name": "m4v3rick",
+            "email": "wirsansoizburg@gmail.com",
+            "role": "Developer"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "Wss\\FlarumLineup\\": "src/"
+        }
+    },
+    "extra": {
+        "flarum-extension": {
+            "title": "Flarum Lineup",
+            "category": "feature",
+            "icon": {
+                "name": "",
+                "color": "",
+                "backgroundColor": ""
+            }
+        },
+        "flarum-cli": {
+            "modules": {
+                "admin": true,
+                "forum": true,
+                "js": true,
+                "jsCommon": true,
+                "css": true,
+                "locale": true,
+                "gitConf": true,
+                "githubActions": true,
+                "prettier": true,
+                "typescript": true,
+                "bundlewatch": false,
+                "backendTesting": true,
+                "editorConfig": true,
+                "styleci": false
+            }
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "autoload-dev": {
+        "psr-4": {
+            "Wss\\FlarumLineup\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test:smoke": "@php tests/run-smoke.php"
+    },
+    "require-dev": {
+        "flarum/testing": "^2.0"
+    }
+}
